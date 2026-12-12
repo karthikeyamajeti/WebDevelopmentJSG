@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session2</title>
+    <style>
+        table{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Understand div and span using inspect and then see -->
+    <h1>This is about div which is block element</h1>
+    <div>I am div</div>
+    <img src="./web.jpg" alt="">
+    <hr>
+    
+    <h1>This is about span which is inline element</h1>
+    <span>I am span</span>
+    <img src="./web.jpg" alt="Image not found">
+
+    <br><br><br>
+
+    <h1>Sub and sup elements</h1>
+    <p>I am 10<sup>th</sup> class student</p>
+    <p>Water molecular formula : H<sub>2</sub>O</p>
+
+    <br><br><br>
+
+    <!-- Whitespaces in html  -->
+    <p>I am paragraph</p>
+    <p>I        am      a       paragraph</p>
+
+    <br><br><br>
+
+    <h1>Semantic Markup</h1>
+    <h2>WEB DEVELOPMENT</h2>
+    <p>Web Development means creating websites</p>
+
+    <hr>
+
+    <header>
+        <h2>WEB DEVELOPMENT</h2>
+    </header>
+    <article>
+        <p>Web Dvelopment means creating websites</p>
+    </article>
+
+    <br><br>
+
+    <h1>HTML Entities</h1>
+    <p>&copy; This is copy right symbol</p>
+    <p>&gt; This is greater than symbol</p>
+    <p>This is&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;space entity</p>
+    
+    <br><br><br>
+    <h1>Tables in HTML</h1>
+    <table border="1">
+        <caption>Student Table</caption>
+        <!-- <tr>
+            <td>SNO</td>
+            <td>NAME</td>
+            <td>AGE</td>
+            <td>HOBBY</td>
+        </tr> -->
+        <tr>
+            <th>SNO</th>
+            <th>NAME</th>
+            <th>AGE</th>
+            <th>HOBBY</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Hatori</td>
+            <td>12</td>
+            <td>Playing Cricket</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Ben</td>
+            <td>10</td>
+            <td>Playing Chess</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Bheem</td>
+            <td>14</td>
+            <td>Listening to Music</td>
+        </tr>
+    </table>
+
+    <br><br><br>
+    <h1>Using semantic tables</h1>
+    <table border="1">
+        <caption>Student Table</caption>
+        <thead>
+            <tr>
+                <th>SNO</th>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>HOBBY</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Hatori</td>
+                <td>12</td>
+                <td>Playing Cricket</td>
+            </tr>
+    
+            <tr>
+                <td>2</td>
+                <td>Ben</td>
+                <td>10</td>
+                <td>Playing Chess</td>
+            </tr>
+    
+            <tr>
+                <td>3</td>
+                <td>Bheem</td>
+                <td>14</td>
+                <td>Listening to Music</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><br><br>
+
+    <h1>RowSpan & ColSpan Attributes</h1>    
+    <!-- First Row  -->
+    <table border="1">
+        <tr>
+            <th colspan="4">SNO</th>
+            <th>NAME</th>
+            <th>AGE</th>
+            <th>HOBBY</th> 
+        </tr>
+    
+        <!-- Second Row -->
+        <tr>
+            <td rowspan="2">1</td>
+            <td>Hatori</td>
+            <td>12</td>
+            <td>Playing Cricket</td>
+        </tr>
+    
+        <!-- Third Row -->
+        <tr>
+            <td>2</td>
+            <td>Ben</td>
+            <td>10</td>
+            <td>Playing Chess</td>
+        </tr>
+        
+        <!-- Fourth Row -->
+        <tr>
+            <td>3</td>
+            <td>Bheem</td>
+            <td>14</td>
+            <td>Listening to Music</td>
+        </tr> 
+    </table>
+    
+    <h1>Exercise on RowSpan and ColumnSpan</h1>
+    <table border="1">
+        <!-- First Row -->
+        <tr>
+            <td rowspan="2">Item</td>
+            <td colspan="2">Price</td>
+        </tr>
+        <!-- Second Row -->
+        <tr>
+            <td>IND</td>
+            <td>USB</td>
+        </tr>
+        <!-- Third Row -->
+        <tr>
+            <td>Laptop</td>
+            <td>56999</td>
+            <td>644.06</td>
+        </tr>
+
+        <!-- Fourth row -->
+        <tr>
+            <td>Mobile</td>
+            <td>22999</td>
+            <td>264.51</td>
+        </tr>
+    </table>
+
+    <br><br><br>
+
+    <h1>Porfolio Website</h1>
+    <h1>Karthikeya</h1> 
+    <p>I am Full Stack Developer</p>
+
+    <img src="./boyavatar.jpg" alt="My Image">  
+
+    <p>About: I am currently studying in <b>II Year</b></p>
+
+    <table border="1">
+        <tr>
+            <th>SNO</th>
+            <th>Name of Study</th>
+            <th>Name of Institution</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>10<sup>th</sup></td>
+            <td>Viswavani English Medium High School</td>
+            <td>92</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>12<sup>th</sup></td>
+            <td>Sarada Educational Institutions</td>
+            <td>91</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>B.Tech</td>
+            <td>PVPSIT</td>
+            <td>93</td>
+        </tr>
+    </table>
+</body>
+</html>
